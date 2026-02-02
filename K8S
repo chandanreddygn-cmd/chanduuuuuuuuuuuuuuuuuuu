@@ -1,0 +1,40 @@
+Got it 👍 **Next → Kubernetes**, same **simple, senior-mentor style**.
+
+---
+
+![Image](https://kubernetes.io/images/docs/kubernetes-cluster-architecture.svg)
+
+![Image](https://cdn.prod.website-files.com/62d8507d84c54d10d1d063ee/65005e7c1c0b1257a0888366_aHViPTExODg0NyZjbWQ9aXRlbWVkaXRvcmltYWdlJmZpbGVuYW1lPWl0ZW1lZGl0b3JpbWFnZV82MGU1ZTUwMGM4ZTczLmpwZyZ2ZXJzaW9uPTAwMDAmc2lnPTM4MDk1ZDRmZjRiYjEzNDc1YzhmMGMxMGZhZGE0NTRk.jpeg)
+
+![Image](https://dz2cdn1.dzone.com/storage/temp/10561745-kubernetes-figure3.jpg)
+
+## ☸️ Kubernetes (Beginner, Simple English)
+
+**Kubernetes** is a tool that **manages many Docker containers automatically**.
+
+Think of Kubernetes like a **factory manager**.
+
+* **Pod**:
+  The **smallest unit** Kubernetes runs.
+  Like one work desk with one or more workers (containers).
+
+* **Deployment**:
+  Tells Kubernetes **how many pods** to run and **how to update** them.
+  Like saying: “Always keep 3 desks working.”
+
+* **Service**:
+  Gives a **fixed address** to reach pods.
+  Even if desks move, the phone number stays same.
+
+* **Why Kubernetes is needed**:
+  If a container crashes → it restarts
+  If traffic increases → it adds more pods
+  If an update fails → it rolls back
+
+Simple idea:
+Docker runs apps
+Kubernetes **runs, scales, and fixes them automatically**
+
+---
+
+Say **“next”** and I’ll continue with **Kubernetes YAML**, **kubectl commands**, or **real failure examples** 👊
